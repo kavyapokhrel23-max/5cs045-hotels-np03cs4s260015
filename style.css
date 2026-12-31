@@ -1,0 +1,11 @@
+*{
+	box-sizing: border-box;
+}
+
+table{
+	margin: 2rem 2rem;
+}
+
+table tr, th, td{
+	padding:10px;
+}
